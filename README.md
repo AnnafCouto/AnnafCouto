@@ -8,7 +8,7 @@ Then, I went to back to python and Excel (VBA/Macros) to workout clinical trials
 
 After, a two-year MSc provided me with a lot of time to investigate huge amounts of (very complex) chemical data, using all tools I could put my hands on (python, R, MATLAB, SQL, viz tools ...). 
 
-Currently, I decided to <strong>move out from academia</strong> and bring all my academic strenghts to the business world. I aspire to <strong>apply the structured scientific thought</strong> to the on-going, real world data as a <strong>Data Analyst or Data Scientist</strong>.
+Currently, I decided to <strong>move out from academia</strong> and bring all my academic strenghts to the business world. I aspire to <strong>apply the structured scientific thought</strong> to the on-going, real world data as a <strong>Data Scientist</strong>.
 
 My focus is more than just running code. It is to understand business logic, structure the analysis, discuss data, results and algorithms performance, to deliver actional values, wheter it is in Finance, Reatail ou Tech.
 
